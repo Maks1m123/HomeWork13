@@ -24,14 +24,18 @@ public class Main {
 
         //task3
         System.out.println("Task3");
+
         Product p1 = new Product(23, "Телевизор", 12300, "техника");
         Product p2 = new Product(55, "Вода", 600, "газировка");
+
 
         Product[] basket1 = {p1};
         Product[] basket2 = {p2};
 
         Order order = new Order("Покукатель1", basket1);
         Order order1 = new Order("Покупатель1", basket2);
+
+
 
         System.out.println(Arrays.toString(basket1));
         System.out.println(Arrays.toString(basket2));

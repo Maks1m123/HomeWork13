@@ -23,6 +23,9 @@ public class Product {
         if (o == null || getClass() != o.getClass()){ return false;}
         Product other = (Product) o;
         return id == other.id && Objects.equals(category, other.category);
-
     }
+
+
+
+
 }
